@@ -6,4 +6,4 @@
 
 Entry for [One-Liner Laughs: A Beginner's Joke Bounty](https://make.fun/c/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260) on make.fun.
 
-Run `main.ts`; it writes the one-liner to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
+Run `main.ts` with Node; it writes the one-liner to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
